@@ -1,7 +1,7 @@
 ---
 title: "Model Selection dengan AIC/CV untuk Prediksi Output Listrik CCPP"
 subtitle: "Pemilihan model, validasi silang, dan stabilitas hasil pada lima pengacakan"
-author: "Adit (140720260011) · Sopo (140720260017)"
+author: "Rasendriya (140720260011) · Yuda Taufiqurahman Wenske (140720260017)"
 date: "Tahun Ajaran 2026/2027"
 output:
   html_document:
