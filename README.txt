@@ -49,16 +49,13 @@ Tombol robot (pojok kanan bawah) membuka Analysis Assistant.
 
 LOGIKA SLIDER (Grafik 2 di halaman 02 dan grafik model terbaik di halaman 03)
 -----------------------------------------------------------------------------
-Mengikuti lab interaktif pada file HTML Bayesian: panel "Kontrol" di kiri, grafik, kartu
-metrik, dan teks interpretasi di kanan. Setiap slider memakai oninput di browser, sehingga
-semuanya diperbarui seketika tanpa memanggil server:
+Setiap slider memakai oninput di browser, sehingga semuanya diperbarui seketika tanpa memanggil server:
   1. nilai semua slider dibaca dan ditulis di samping labelnya;
   2. Test RMSE dan R2 dihitung ulang pada N data test pertama;
   3. grafik SVG digambar ulang (data test, model aktif, dan model terbaik CV sebagai
      pembanding putus-putus);
   4. kartu metrik, label kelas (misalnya "Penalti kuat"), dan teks interpretasi diperbarui.
-Slider parameter memilih model/faktor sp/mtry dari hasil yang sudah dihitung di R.Rmd,
-bukan melatih ulang model di browser.
+Slider parameter memilih model/faktor sp/mtry dari hasil yang sudah dihitung di R.Rmd.
 
 MEMBUAT ULANG HASIL ANALISIS (OPSIONAL)
 ---------------------------------------
